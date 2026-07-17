@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋, I'm Vishesh Katiyar
 
-<!--
-**visheshkatiyar/visheshkatiyar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Student in Applied AI and Data Science, IIT Jodhpur
 
-Here are some ideas to get you started:
+🤖 Building AI applications with Python | Exploring Machine Learning, Generative AI, and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- Python
+- Machine Learning
+- Artificial Intelligence
+- Data Science
+- Git & GitHub
+
+## 📚 Currently Learning
+
+- Large Language Models (LLMs)
+- Prompt Engineering
+- RAG (Retrieval-Augmented Generation)
+- Deep Learning
+- Generative AI
